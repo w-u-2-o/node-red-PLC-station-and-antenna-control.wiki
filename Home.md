@@ -44,9 +44,7 @@ Unfortunately the node-red-contrib-modbus package does not allow for non-hard-co
 Antenna switch settings are saved in c:\node-red\antenna_settings.json. The directory will be created if it is missing.
  
 Developed under node 16.12.0 and npm 8.1.0.
- 
 
-![Capture3](https://user-images.githubusercontent.com/100238155/158894107-a579706c-f831-4f89-93d5-2f1c9d900843.JPG)
+![Capture](https://user-images.githubusercontent.com/100238155/200618892-49a52080-69e6-41b8-9bf6-f5fb75c36936.JPG)
 
-![Capture2](https://user-images.githubusercontent.com/100238155/158894120-5ba2ec29-5fd5-4f26-981f-2615aed113ee.JPG)
 
