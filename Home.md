@@ -1,4 +1,5 @@
-![Capture](https://user-images.githubusercontent.com/100238155/158894080-e85f3db0-ce78-40e2-a313-3b1f03c35c43.JPG)
+
+![Capture](https://user-images.githubusercontent.com/100238155/200618543-96127ac4-53a2-4801-b7dc-277bca4e5aa3.JPG)
 
 # node-red-PLC-station-and-antenna-control
 
